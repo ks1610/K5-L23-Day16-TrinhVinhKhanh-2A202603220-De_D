@@ -1,6 +1,6 @@
 # Attribution for Wikimedia Commons Sample Pool
 
-All 40 images in `data/images/` are sourced from Wikimedia Commons under open licenses (`CC0 1.0`, `CC BY`, `CC BY-SA`, `Public Domain`).
+All 60 images in `data/images/` are sourced from Wikimedia Commons under open licenses (`CC0 1.0`, `CC BY`, `CC BY-SA`, `Public Domain`).
 
 | sample_id | File | License | Author | Source URL |
 | --- | --- | --- | --- | --- |
@@ -44,3 +44,23 @@ All 40 images in `data/images/` are sourced from Wikimedia Commons under open li
 | img-38 | File:Transmission Gully Motorway driving in fog.jpg | CC BY-SA 4.0 | Panamitsu | https://commons.wikimedia.org/wiki/File:Transmission_Gully_Motorway_driving_in_fog.jpg |
 | img-39 | File:Morning fog 164744.jpg | CC BY 2.0 | SalTheColourGeek | https://commons.wikimedia.org/wiki/File:Morning_fog_164744.jpg |
 | img-40 | File:Dark1.jpg | CC BY-SA 4.0 | Siddhant95 | https://commons.wikimedia.org/wiki/File:Dark1.jpg |
+| img-41 | File:Anawrahta road traffic.jpg | CC BY-SA 4.0 | kallerna | https://commons.wikimedia.org/wiki/File:Anawrahta_road_traffic.jpg |
+| img-42 | File:AP-7 - Vilafranca del Penedès - P1140993.jpg | CC BY-SA 4.0 | Pere López Brosa | https://commons.wikimedia.org/wiki/File:AP-7_-_Vilafranca_del_Pened%C3%A8s_-_P1140993.jpg |
+| img-43 | File:Avenida Paulista vista da Consolação.jpg | CC BY 4.0 | Boaventuravinicius | https://commons.wikimedia.org/wiki/File:Avenida_Paulista_vista_da_Consola%C3%A7%C3%A3o.jpg |
+| img-44 | File:Bielsko-Biała, ulica Warszawska, korek 02.jpg | CC BY-SA 4.0 | Kamil Czaiński | https://commons.wikimedia.org/wiki/File:Bielsko-Bia%C5%82a,_ulica_Warszawska,_korek_02.jpg |
+| img-45 | File:23 de Maio e obelisco - panoramio - Alexandre Possi.jpg | CC BY 3.0 | Alexandre Possi | https://commons.wikimedia.org/wiki/File:23_de_Maio_e_obelisco_-_panoramio_-_Alexandre_Possi.jpg |
+| img-46 | File:23 de Maio e obelisco - panoramio.jpg | CC BY 3.0 | Alexandre Possi | https://commons.wikimedia.org/wiki/File:23_de_Maio_e_obelisco_-_panoramio.jpg |
+| img-47 | File:Avenida principal de noche.jpg | CC0 1.0 | Zijun93 | https://commons.wikimedia.org/wiki/File:Avenida_principal_de_noche.jpg |
+| img-48 | File:Avenida Salaverry de noche 2018.jpg | CC BY-SA 4.0 | Mayimbú | https://commons.wikimedia.org/wiki/File:Avenida_Salaverry_de_noche_2018.jpg |
+| img-49 | File:Bhubaneswar at night.JPG | CC BY-SA 4.0 | Adityakay | https://commons.wikimedia.org/wiki/File:Bhubaneswar_at_night.JPG |
+| img-50 | File:LLuvia en Zarzaparrillas Koakalko. - panoramio.jpg | CC BY 3.0 | ArCaRa | https://commons.wikimedia.org/wiki/File:LLuvia_en_Zarzaparrillas_Koakalko._-_panoramio.jpg |
+| img-51 | File:Los Heroes-Koakalko. - panoramio.jpg | CC BY 3.0 | ArCaRa | https://commons.wikimedia.org/wiki/File:Los_Heroes-Koakalko._-_panoramio.jpg |
+| img-52 | File:Auto's in de Vijzelstraat nemen een bad, Bestanddeelnr 920-4435.jpg | CC0 1.0 | Anefo | https://commons.wikimedia.org/wiki/File:Auto%27s_in_de_Vijzelstraat_nemen_een_bad,_Bestanddeelnr_920-4435.jpg |
+| img-53 | File:Dia lluvioso.jpg | CC BY-SA 4.0 | Barrio santa ines florencio varela | https://commons.wikimedia.org/wiki/File:Dia_lluvioso.jpg |
+| img-54 | File:Brusel, Anspach II.jpg | CC BY 3.0 | I would appreciate being notified if you use my work outside | https://commons.wikimedia.org/wiki/File:Brusel,_Anspach_II.jpg |
+| img-55 | File:Brusel, Anspach III.jpg | CC BY 3.0 | I would appreciate being notified if you use my work outside | https://commons.wikimedia.org/wiki/File:Brusel,_Anspach_III.jpg |
+| img-56 | File:Chuva em Viçosa.jpg | CC BY-SA 4.0 | Mateus S. Figueiredo | https://commons.wikimedia.org/wiki/File:Chuva_em_Vi%C3%A7osa.jpg |
+| img-57 | File:Night view 1.jpg | CC BY-SA 4.0 | Kokul Jose | https://commons.wikimedia.org/wiki/File:Night_view_1.jpg |
+| img-58 | File:Auch - Rue Dessoles - 20170204 (1).jpg | CC BY-SA 4.0 | Olybrius | https://commons.wikimedia.org/wiki/File:Auch_-_Rue_Dessoles_-_20170204_(1).jpg |
+| img-59 | File:Fahrradweg im Nebel.jpg | CC BY-SA 4.0 | Lemi1968 | https://commons.wikimedia.org/wiki/File:Fahrradweg_im_Nebel.jpg |
+| img-60 | File:Mahendra Highway.jpg | CC BY-SA 4.0 | Gaurav Dhwaj Khadka | https://commons.wikimedia.org/wiki/File:Mahendra_Highway.jpg |

@@ -1,9 +1,7 @@
-data/
 .venv/
+venv/
 __pycache__/
+.pytest_cache/
 .idea/
-Scripts/
-
 Lib/
 pyvenv.cfg
-venv/
