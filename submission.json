@@ -1,0 +1,23 @@
+{
+  "schema": "day16-codex-v1",
+  "group_id": "",
+  "track": "D",
+  "status": "draft",
+  "protocol": {
+    "pool": "",
+    "evaluation_unit": "scene",
+    "baseline": {
+      "name": "",
+      "seed": null
+    },
+    "proposed": {
+      "name": "",
+      "seed": null
+    },
+    "split_rule": "",
+    "verification_rule": "",
+    "scene_basis": "verified",
+    "coverage_axes": [],
+    "grouping_rule": ""
+  }
+}
