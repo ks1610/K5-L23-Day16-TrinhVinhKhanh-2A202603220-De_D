@@ -1,0 +1,35 @@
+{
+  "_note": "Cau hinh tham so cho pipeline phan tich do phu De D (tat dinh, khong hardcode trong code).",
+  "coverage_axes": {
+    "thoi_diem": [
+      "ngay",
+      "dem"
+    ],
+    "thoi_tiet": [
+      "quang",
+      "mua",
+      "suong"
+    ]
+  },
+  "cell_id_format": "{thoi_diem}_{thoi_tiet}",
+  "target_per_cell": 6,
+  "hash": {
+    "library": "ImageHash==4.3.2",
+    "function": "average_hash",
+    "hash_size": 8,
+    "bits": 64,
+    "max_hamming": 8,
+    "compare": "<="
+  },
+  "grouping": "union-find tren moi cap co aHash Hamming <= 8 de danh gia bo loc tu dong; dem canh chinh thuc theo scene_id da xac minh (scene_basis=verified)",
+  "seed": null,
+  "audit": {
+    "include_all_grouped": true,
+    "boundary_band": [
+      9,
+      10
+    ],
+    "include_all_same_scene": true
+  }
+}
+

@@ -1,0 +1,9 @@
+data/
+.venv/
+__pycache__/
+.idea/
+Scripts/
+
+Lib/
+pyvenv.cfg
+venv/
