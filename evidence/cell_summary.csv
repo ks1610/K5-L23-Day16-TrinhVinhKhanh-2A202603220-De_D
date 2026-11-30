@@ -1,0 +1,7 @@
+cell_id,target,baseline_images,proposed_scenes,ahash_clusters,missing_by_baseline,missing_scenes,coverage_pct,inflation_ratio,hidden_gap
+ngay_quang,6,12,6,6,0,0,100.0,2.0,False
+ngay_mua,6,4,3,4,2,3,50.0,1.33,False
+ngay_suong,6,3,3,2,3,3,50.0,1.0,False
+dem_quang,6,12,5,10,0,1,83.3,2.4,True
+dem_mua,6,7,4,7,0,2,66.7,1.75,True
+dem_suong,6,0,0,0,6,6,0.0,,False
