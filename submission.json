@@ -4,7 +4,7 @@
   "track": "D",
   "status": "completed",
   "protocol": {
-    "pool": "wikimedia-traffic-weather-40-v1",
+    "pool": "wikimedia-traffic-weather-60-v1",
     "evaluation_unit": "scene",
     "baseline": {
       "name": "Đếm ảnh trước khi gộp (mỗi ảnh = 1 lượt trong ô)",
@@ -14,8 +14,8 @@
       "name": "Đếm cảnh sau khi gộp theo scene_id đã xác minh (đối chứng với ImageHash aHash <= 8)",
       "seed": null
     },
-    "split_rule": "So sánh hai cách đếm trên cùng toàn bộ 40 ảnh của pool (38 ảnh trong 6 ô điều kiện và 2 mẫu unknown) với chỉ tiêu target=6 cảnh/ô; không chia train/dev/test.",
-    "verification_rule": "Kiểm tra trực quan toàn bộ hợp của: (1) mọi cặp có aHash <= 8 (12 cặp), (2) mọi cặp ở vùng biên Hamming 9-10 (8 cặp), và (3) mọi cặp cùng scene_id xác minh (23 cặp), tổng hợp thành 34 cặp duy nhất trong evidence/pairs.csv kèm đối chiếu provenance Wikimedia Commons.",
+    "split_rule": "So sánh hai cách đếm trên cùng toàn bộ 60 ảnh của pool (58 ảnh trong 6 ô điều kiện và 2 mẫu unknown) với chỉ tiêu target=10 cảnh/ô; không chia train/dev/test.",
+    "verification_rule": "Kiểm tra trực quan toàn bộ hợp của: (1) mọi cặp có aHash <= 8 (13 cặp), (2) mọi cặp ở vùng biên Hamming 9-10 (10 cặp), và (3) mọi cặp cùng scene_id xác minh (25 cặp), tổng hợp thành 38 cặp duy nhất trong evidence/pairs.csv kèm đối chiếu provenance Wikimedia Commons.",
     "scene_basis": "verified",
     "coverage_axes": [
       "thoi_diem",

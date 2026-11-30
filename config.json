@@ -12,7 +12,7 @@
     ]
   },
   "cell_id_format": "{thoi_diem}_{thoi_tiet}",
-  "target_per_cell": 6,
+  "target_per_cell": 10,
   "hash": {
     "library": "ImageHash==4.3.2",
     "function": "average_hash",
@@ -32,4 +32,3 @@
     "include_all_same_scene": true
   }
 }
-
