@@ -1,23 +1,26 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "K5-L23-2A202603220",
   "track": "D",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "wikimedia-traffic-weather-40-v1",
     "evaluation_unit": "scene",
     "baseline": {
-      "name": "",
+      "name": "Đếm ảnh trước khi gộp (mỗi ảnh = 1 lượt trong ô)",
       "seed": null
     },
     "proposed": {
-      "name": "",
+      "name": "Đếm cảnh sau khi gộp theo scene_id đã xác minh (đối chứng với ImageHash aHash <= 8)",
       "seed": null
     },
-    "split_rule": "",
-    "verification_rule": "",
+    "split_rule": "So sánh hai cách đếm trên cùng toàn bộ 40 ảnh của pool (38 ảnh trong 6 ô điều kiện và 2 mẫu unknown) với chỉ tiêu target=6 cảnh/ô; không chia train/dev/test.",
+    "verification_rule": "Kiểm tra trực quan toàn bộ hợp của: (1) mọi cặp có aHash <= 8 (12 cặp), (2) mọi cặp ở vùng biên Hamming 9-10 (8 cặp), và (3) mọi cặp cùng scene_id xác minh (23 cặp), tổng hợp thành 34 cặp duy nhất trong evidence/pairs.csv kèm đối chiếu provenance Wikimedia Commons.",
     "scene_basis": "verified",
-    "coverage_axes": [],
-    "grouping_rule": ""
+    "coverage_axes": [
+      "thoi_diem",
+      "thoi_tiet"
+    ],
+    "grouping_rule": "Đọc tham số từ config.json: dùng mã cảnh xác minh (scene_id khớp group_id trong data_manifest.csv) để tính độ phủ chính thức; đồng thời chạy union-find với imagehash.average_hash (hash_size=8, Hamming <= 8) để đo sai số gộp tự động."
   }
 }
