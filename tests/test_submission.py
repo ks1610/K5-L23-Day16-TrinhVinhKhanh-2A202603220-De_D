@@ -25,7 +25,7 @@ def test_submission_json_and_config():
     assert proto["proposed"]["name"]
 
     cfg = json.loads((ROOT_DIR / "config.json").read_text(encoding="utf-8"))
-    assert cfg["target_per_cell"] == 6
+    assert cfg["target_per_cell"] == 10
     assert cfg["hash"]["function"] == "average_hash"
     assert cfg["hash"]["max_hamming"] == 8
     assert (ROOT_DIR / "requirements.txt").exists()
@@ -58,7 +58,7 @@ def test_csv_headers_and_referential_integrity():
     obs_ids = {r["sample_id"] for r in obs}
     quota_cells = {r["cell_id"] for r in quota}
 
-    assert len(manifest) == 40
+    assert len(manifest) == 60
     assert manifest_ids == obs_ids
     for r in manifest:
         assert r["rights_status"] == "allowed"
@@ -70,7 +70,7 @@ def test_csv_headers_and_referential_integrity():
         assert r["cell_id"] in quota_cells | {"unknown"}
         assert r["scene_id"] == manifest_group[r["sample_id"]]
 
-    assert len(pairs) == 34
+    assert len(pairs) == 38
     for p in pairs:
         assert p["left_id"] in manifest_ids
         assert p["right_id"] in manifest_ids
@@ -81,33 +81,33 @@ def test_csv_headers_and_referential_integrity():
 
 def test_analysis_invariants_and_generated_evidence():
     res = analyze(ROOT_DIR)
-    assert res["verified_checksums"] == 40
+    assert res["verified_checksums"] == 60
     assert res["checksum_errors"] == []
     assert res["pair_mismatches"] == []
 
     s = res["summary"]
-    assert s["total_images_all"] == 40
-    assert s["total_images_known_cells"] == 38
-    assert s["redundant_images_known_cells"] == 17
+    assert s["total_images_all"] == 60
+    assert s["total_images_known_cells"] == 58
+    assert s["redundant_images_known_cells"] == 19
     assert s["unknown_images"] == 2
-    assert s["total_target_scenes"] == 36
-    assert s["total_verified_scenes_known_cells"] == 21
-    assert s["total_missing_scenes"] == 15
+    assert s["total_target_scenes"] == 60
+    assert s["total_verified_scenes_known_cells"] == 39
+    assert s["total_missing_scenes"] == 21
     assert s["cells_met_baseline"] == 3
     assert s["cells_met_proposed"] == 1
 
     pm = res["pair_metrics"]
-    assert pm["checked_pairs"] == 34
-    assert pm["tp"] == 6
+    assert pm["checked_pairs"] == 38
+    assert pm["tp"] == 7
     assert pm["fp"] == 6
     assert pm["fn"] == 3
-    assert pm["tn"] == 19
-    assert pm["boundary_band_pairs"] == 8
+    assert pm["tn"] == 22
+    assert pm["boundary_band_pairs"] == 10
     assert pm["boundary_near_duplicate"] == 1
 
     cells = {c["cell_id"]: c for c in res["cells"]}
     assert cells["dem_suong"]["baseline_images"] == 0
-    assert cells["dem_suong"]["missing_scenes"] == 6
+    assert cells["dem_suong"]["missing_scenes"] == 10
     assert cells["dem_quang"]["hidden_gap"] is True
     assert cells["dem_mua"]["hidden_gap"] is True
 
@@ -121,4 +121,3 @@ def test_analysis_invariants_and_generated_evidence():
         "evidence/figures/hamming_distribution.png",
     ]:
         assert (ROOT_DIR / rel).exists(), f"Missing generated evidence: {rel}"
-
